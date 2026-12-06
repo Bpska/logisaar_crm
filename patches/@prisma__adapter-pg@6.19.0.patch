@@ -1,0 +1,24 @@
+diff --git a/dist/index.js b/dist/index.js
+index 6baabe2c0e64b622bbf3ced044c4299e911b8007..2a82d6f16b60f620c37a64ff3580ec223e643c84 100644
+--- a/dist/index.js
++++ b/dist/index.js
+@@ -240,6 +240,7 @@ function fieldToColumnType(fieldTypeId) {
+     case ScalarColumnType.INET:
+     case ScalarColumnType.CIDR:
+     case ScalarColumnType.XML:
++    case 19:
+       return import_driver_adapter_utils.ColumnTypeEnum.Text;
+     case ScalarColumnType.BYTEA:
+       return import_driver_adapter_utils.ColumnTypeEnum.Bytes;
+diff --git a/dist/index.mjs b/dist/index.mjs
+index f2be06d905e655e92bcfefbaeca7fa7b58b4eede..abb18dbec1bd4dc4ae7218d44f03396eb14ffc8c 100644
+--- a/dist/index.mjs
++++ b/dist/index.mjs
+@@ -204,6 +204,7 @@ function fieldToColumnType(fieldTypeId) {
+     case ScalarColumnType.INET:
+     case ScalarColumnType.CIDR:
+     case ScalarColumnType.XML:
++    case 19:
+       return ColumnTypeEnum.Text;
+     case ScalarColumnType.BYTEA:
+       return ColumnTypeEnum.Bytes;

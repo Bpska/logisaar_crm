@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+coverage/
+apps/web/dist/
+*.tsbuildinfo
+
+# Environment (keep the template)
+.env
+.env.*
+!.env.example
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+pnpm-debug.log*
+
+# Editors and OS
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea/
+.DS_Store
+Thumbs.db
+
+# Vite / tooling caches
+.vite/
+.cache/
+.eslintcache
+
+# Local file uploads (StorageService local driver)
+apps/api/uploads/

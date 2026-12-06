@@ -1,0 +1,71 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 220 20% 10%;
+    --card: 0 0% 100%;
+    --card-foreground: 220 20% 10%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 20% 10%;
+    --primary: 148 100% 38%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 148 20% 96%;
+    --secondary-foreground: 148 50% 20%;
+    --muted: 220 16% 96%;
+    --muted-foreground: 220 10% 45%;
+    --accent: 148 40% 94%;
+    --accent-foreground: 148 80% 25%;
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+    --success: 148 100% 38%;
+    --success-foreground: 0 0% 100%;
+    --warning: 38 92% 50%;
+    --warning-foreground: 30 80% 12%;
+    --border: 220 13% 90%;
+    --input: 220 13% 88%;
+    --ring: 148 100% 38%;
+    --radius: 0.75rem;
+  }
+  .dark {
+    --background: 220 20% 6%;
+    --foreground: 220 15% 95%;
+    --card: 220 20% 9%;
+    --card-foreground: 220 15% 95%;
+    --popover: 220 20% 9%;
+    --popover-foreground: 220 15% 95%;
+    --primary: 148 100% 41%;
+    --primary-foreground: 220 20% 6%;
+    --secondary: 220 20% 13%;
+    --secondary-foreground: 220 15% 95%;
+    --muted: 220 20% 13%;
+    --muted-foreground: 220 10% 55%;
+    --accent: 148 40% 14%;
+    --accent-foreground: 148 100% 55%;
+    --destructive: 0 62.8% 45%;
+    --destructive-foreground: 0 0% 100%;
+    --success: 148 100% 41%;
+    --success-foreground: 220 20% 6%;
+    --warning: 38 92% 55%;
+    --warning-foreground: 30 80% 12%;
+    --border: 220 20% 15%;
+    --input: 220 20% 15%;
+    --ring: 148 100% 41%;
+  }
+  * { @apply border-border; }
+  body { @apply bg-background text-foreground antialiased; font-feature-settings: 'cv02', 'cv03', 'cv04', 'cv11'; }
+}
+
+.tiptap-editor .ProseMirror { min-height: 140px; outline: none; padding: 0.75rem; font-size: 0.875rem; }
+.tiptap-editor .ProseMirror p.is-editor-empty:first-child::before {
+  content: attr(data-placeholder); color: hsl(var(--muted-foreground)); float: left; height: 0; pointer-events: none;
+}
+.tiptap-editor .ProseMirror ul { list-style: disc; padding-left: 1.25rem; }
+.tiptap-editor .ProseMirror ol { list-style: decimal; padding-left: 1.25rem; }
+.tiptap-editor .ProseMirror a { color: hsl(var(--primary)); text-decoration: underline; }
+.email-html p { margin: 0.25rem 0; }
+.email-html ul { list-style: disc; padding-left: 1.25rem; }
+.email-html ol { list-style: decimal; padding-left: 1.25rem; }
+.email-html a { color: hsl(var(--primary)); text-decoration: underline; }
